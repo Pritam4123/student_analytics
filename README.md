@@ -2,10 +2,20 @@
 
 [![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Tests](https://img.shields.io/badge/tests-126%20passed-brightgreen.svg)](https://github.com/your-org/student-analytics/actions)
-[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen.svg)](https://github.com/your-org/student-analytics)
+[![Tests](https://img.shields.io/badge/tests-126%20passed-brightgreen.svg)](https://github.com/Pritam4123/student_analytics/actions)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen.svg)](https://github.com/Pritam4123/student_analytics)
 
 A modular, production-ready Python pipeline that ingests student performance data from PostgreSQL, computes metrics, detects anomalies, and exports actionable JSON reports.
+
+## About
+
+The Student Performance Analytics Pipeline is a robust, scalable solution designed to analyze educational data efficiently. It seamlessly integrates with PostgreSQL databases to extract student performance records, applies advanced statistical methods for metric calculation, anomaly detection, and segmentation, and produces structured JSON reports. Built with a focus on reliability, modularity, and ease of use, the pipeline incorporates comprehensive error handling, configurable logging, and a user-friendly command-line interface. This tool empowers educators and administrators to gain actionable insights from data, supporting data-driven decision-making in academic environments.
+
+### Key Objectives
+- Automate the extraction and analysis of student performance data.
+- Provide accurate metrics and anomaly detection to identify trends and outliers.
+- Ensure data integrity through validation and quality checks.
+- Deliver exportable reports for integration with visualization tools or further processing.
 
 ## Author
 
@@ -42,8 +52,8 @@ Pritam Dutta <duttapritam752@gmail.com>
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-org/student-analytics.git
-   cd student-analytics
+   git clone https://github.com/Pritam4123/student_analytics.git
+   cd student_analytics
    ```
 
 2. **Create and activate virtual environment:**
@@ -200,8 +210,8 @@ See [CHANGELOG.md](CHANGELOG.md) for a list of changes and version history.
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/your-org/student-analytics/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/student-analytics/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Pritam4123/student_analytics/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Pritam4123/student_analytics/discussions)
 - **Documentation**: See inline code documentation and docstrings
 
 ## Roadmap
